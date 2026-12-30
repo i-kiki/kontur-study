@@ -22,19 +22,43 @@ The content and study schedule reflect a particular course and exam. They are in
 - **Achievements** — keep track of learning milestones.
 - **Data backup** — export and restore progress from the app's data section.
 
-## `> START HERE_`
+## `> GET STARTED_`
 
-1. Download this repository using **Code → Download ZIP**, then unzip it.
-2. Open **`index.html`** in a web browser.
-3. Choose **«План по дням»** to start with the study plan.
+The interface and learning materials are in Russian. Choose the version that works for you:
 
-The HTML version runs locally without an internet connection and does not require installation or a build step. The interface and learning materials are in Russian.
+### `01 / macOS app`
+
+**Requirements:** a Mac with Apple Silicon and macOS 13 or later, as specified in the original app bundle. This build has not yet been tested for this release.
+
+1. Open the **Releases** section of this repository.
+2. Under **Assets**, download **`Kontur-Mac.zip`**. If the file is not there yet, the macOS release has not been published.
+3. In Finder, double-click the ZIP to extract it.
+4. Open **`Контур.app`**, then choose **«План по дням»** to start studying.
+
+macOS may show a security warning depending on the app's signing and notarization status. If the app does not open, you can use the browser edition below.
+
+### `02 / Browser edition`
+
+1. At the top of this repository, select **Code → Download ZIP**.
+2. Extract the ZIP on your computer.
+3. Open the extracted folder and double-click **`index.html`** to open it in a browser.
+4. Choose **«План по дням»** to start studying.
+
+The browser edition is a standalone HTML file intended to run locally without an internet connection or a build step. Browser behaviour still needs hands-on testing. On GitHub, `index.html` is shown as source code; download it to use the app locally.
 
 ## `> YOUR PROGRESS_`
 
-Progress is stored locally in the browser. It can be lost if browser data is cleared, and it is not automatically shared between browsers or devices. Use **«Мои данные» → «Скачать копию»** to export a backup, and **«Восстановить»** to import it.
+The macOS app and browser edition keep progress separately. Browser data may be lost if it is cleared, and it is not automatically shared between browsers or devices.
 
-A separate macOS app build was included in the original distribution. Its storage is separate from the browser version; use the export and restore options to move progress between them. This repository contains the standalone HTML edition, not the macOS wrapper source code.
+To back up or transfer progress:
+
+1. In the version you currently use, open **«Мои данные» → «Скачать копию»**.
+2. Save the downloaded backup file.
+3. In the other version, open **«Мои данные» → «Восстановить»** and select that file.
+
+Restoring a backup replaces the current progress in the destination. The transfer process is described by the app but has not yet been tested for this release.
+
+The repository contains the standalone HTML edition; the macOS wrapper's source code was not included in the supplied project.
 
 ## `> BUILT WITH_`
 
