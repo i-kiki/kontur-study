@@ -31,7 +31,7 @@ The interface and learning materials are in Russian. Choose the version that wor
 **Requirements:** a Mac with Apple Silicon and macOS 13 or later, as specified in the original app bundle. This build has not yet been tested for this release.
 
 1. Open the **Releases** section of this repository.
-2. Under **Assets**, download **`Kontur.zip`**. If the file is not there yet, the macOS release has not been published.
+2. Under **Assets**, download **`Контур.zip`**. If the file is not there yet, the macOS release has not been published.
 3. In Finder, double-click the ZIP to extract it.
 4. Open **`Контур.app`**, then choose **«План по дням»** to start studying.
 
